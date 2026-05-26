@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Gold Zakat Estimator</string>
+
+    <string-array name="gold_types">
+        <item>Keep (Kategori Simpan)</item>
+        <item>Wear (Kategori Pakai)</item>
+    </string-array>
+</resources>

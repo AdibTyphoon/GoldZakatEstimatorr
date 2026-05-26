@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GoldZakatEstimator" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/primary_gold</item>
+        <item name="colorPrimaryDark">@color/primary_dark_gold</item>
+        <item name="colorAccent">@color/accent_green</item>
+    </style>
+
+    <style name="Theme.GoldZakatEstimator" parent="Base.Theme.GoldZakatEstimator" />
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="@color/background_light">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Developer Profile"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent_green"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name:\nMuhammad Adib Bin Ahmad Zobri"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/text_dark"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student Number:\n2025928489"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textColor="@color/text_dark"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Programme Code:\nCDCS251"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textColor="@color/text_dark"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Group:\nRCDCS2515B"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textColor="@color/text_dark"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="© 2026 All Rights Reserved."
+        android:textSize="13sp"
+        android:textColor="#757575"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvGithubLink"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Open GitHub Repository"
+        android:textColor="#1A237E"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:padding="8dp"/>
+</LinearLayout>
